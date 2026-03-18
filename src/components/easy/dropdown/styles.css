@@ -1,0 +1,47 @@
+.dd-wrapper {
+  padding: 50px;
+}
+
+.dd-dropdown {
+  width: 200px;
+  position: relative;
+  font-family: sans-serif;
+}
+
+.dd-header {
+  padding: 10px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dd-list {
+  position: absolute;
+  width: 100%;
+  border: 1px solid #ccc;
+  background: white;
+  margin-top: 4px;
+  max-height: 150px;
+  overflow-y: auto;
+  list-style: none;
+  padding: 0;
+  z-index: 10;
+}
+
+.dd-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dd-item:hover,
+.dd-item.dd-active {
+  background-color: #f0f0f0;
+}
+
+.dd-arrow {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}

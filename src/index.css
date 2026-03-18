@@ -1,0 +1,294 @@
+/* ─── RESET & BASE ──────────────────────────────────── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: #213547;
+  background-color: #ffffff;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* ─── APP LAYOUT ────────────────────────────────────── */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ─── SIDEBAR ───────────────────────────────────────── */
+.sidebar {
+  width: 270px;
+  background: #1a1a2e;
+  color: #eee;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fixed header area */
+.sidebar-header {
+  flex-shrink: 0;
+}
+
+.sidebar h1 {
+  font-size: 1.1rem;
+  padding: 16px 20px;
+  border-bottom: 1px solid #2a2a4a;
+  background: #12122a;
+}
+
+.sidebar h1 a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ─── SIDEBAR TOOLBAR ──────────────────────────────── */
+.sidebar-toolbar {
+  padding: 12px 16px;
+  border-bottom: 1px solid #2a2a4a;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #12122a;
+  flex-shrink: 0;
+}
+
+.sidebar-search {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #1a1a2e;
+  color: #eee;
+  font-size: 0.82rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.sidebar-search::placeholder {
+  color: #666;
+}
+
+.sidebar-search:focus {
+  border-color: #4fc3f7;
+}
+
+.sidebar-controls {
+  display: flex;
+  gap: 6px;
+}
+
+.sidebar-filter,
+.sidebar-sort {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #1a1a2e;
+  color: #aaa;
+  font-size: 0.75rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.sidebar-filter:focus,
+.sidebar-sort:focus {
+  border-color: #4fc3f7;
+}
+
+.sidebar-count {
+  font-size: 0.7rem;
+  color: #555;
+  text-align: right;
+}
+
+.sidebar-empty {
+  padding: 30px 20px;
+  color: #555;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* ─── SCROLLABLE NAV LIST ──────────────────────────── */
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 20px;
+}
+
+/* Section headers */
+.sidebar h3 {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+  padding: 8px 20px;
+  margin: 0;
+  background: linear-gradient(90deg, #e94560, #0f3460);
+  font-weight: 700;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+/* ─── NAV LINKS ─────────────────────────────────────── */
+.sidebar-nav a {
+  display: block;
+  padding: 7px 20px 7px 24px;
+  color: #999;
+  text-decoration: none;
+  font-size: 0.83rem;
+  transition: all 0.15s ease;
+  border-left: 3px solid transparent;
+}
+
+.sidebar-nav a:hover {
+  background: #16213e;
+  color: #ddd;
+  border-left-color: #444;
+}
+
+/* .active is added by NavLink when the route matches */
+.sidebar-nav a.active {
+  background: #0f3460;
+  color: #4fc3f7;
+  font-weight: 600;
+  border-left-color: #4fc3f7;
+}
+
+/* ─── MAIN CONTENT ──────────────────────────────────── */
+.main-content {
+  margin-left: 270px;
+  flex: 1;
+  padding: 32px;
+  min-height: 100vh;
+}
+
+/* ─── HOME PAGE ─────────────────────────────────────── */
+.home h2 {
+  margin-bottom: 8px;
+}
+
+.home p {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.home-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.home-card {
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.home-card:hover {
+  border-color: #ccc;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.home-card h4 {
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.home-card .concepts {
+  color: #888;
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+}
+
+.home-card a {
+  font-size: 0.85rem;
+  color: #e94560;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.home-card a:hover {
+  text-decoration: underline;
+}
+
+/* ─── COMPONENT PAGE ────────────────────────────────── */
+.component-header {
+  margin-bottom: 24px;
+}
+
+.component-header h2 {
+  margin-bottom: 8px;
+}
+
+.component-meta {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.difficulty-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: #1a1a2e;
+  color: #e94560;
+}
+
+.concept-tag {
+  display: inline-block;
+  background: #e8f4fd;
+  color: #0f3460;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.component-render {
+  border-top: 1px solid #eee;
+  padding-top: 24px;
+}
+
+/* ─── 404 PAGE ──────────────────────────────────────── */
+.not-found {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.not-found h2 {
+  font-size: 4rem;
+  color: #e94560;
+  margin-bottom: 8px;
+}
+
+.not-found p {
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.not-found a {
+  color: #e94560;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.not-found a:hover {
+  text-decoration: underline;
+}

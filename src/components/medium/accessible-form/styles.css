@@ -1,0 +1,125 @@
+/* Accessible Form Styles */
+
+/* General Form Layout */
+.af-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.af-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.af-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.af-label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.af-input,
+.af-container textarea,
+.af-container select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.af-container textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.af-input:focus,
+.af-container textarea:focus,
+.af-container select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.af-error-input {
+  border-color: #dc3545 !important;
+}
+
+.af-error {
+  color: #dc3545;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.af-success {
+  color: #28a745;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+/* Radio and Checkbox Layout */
+.af-radio-group,
+.af-checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.af-radio-label,
+.af-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Button */
+.af-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.af-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Accessibility focus outline for checkboxes and radios */
+.af-container input[type="checkbox"]:focus,
+.af-container input[type="radio"]:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .af-container {
+    padding: 1rem;
+  }
+
+  .af-radio-group,
+  .af-checkbox-group {
+    flex-direction: column;
+  }
+}
+
+.af-terms-input {
+  width: 10px;
+}

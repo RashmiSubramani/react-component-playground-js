@@ -1,0 +1,94 @@
+/* Container */
+.cmt-wrapper {
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+/* Top-level input */
+.cmt-new-comment {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.cmt-new-comment input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.cmt-new-comment button {
+  padding: 10px 16px;
+  background-color: #4a8ef5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cmt-new-comment button:hover {
+  background-color: #3678d8;
+}
+
+/* Each comment block */
+.cmt-comment {
+  border-left: 2px solid #ccc;
+  padding-left: 15px;
+  margin-bottom: 15px;
+}
+
+.cmt-comment > div {
+  margin-bottom: 8px;
+}
+
+/* Reply button */
+.cmt-reply-btn {
+  background: none;
+  border: none;
+  color: #4a8ef5;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.cmt-reply-btn:hover {
+  text-decoration: underline;
+}
+
+/* Reply input box */
+.cmt-reply-box {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.cmt-reply-box input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.cmt-reply-box button {
+  padding: 8px 14px;
+  background-color: #4a8ef5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cmt-reply-box button:hover {
+  background-color: #3678d8;
+}
+
+/* Replies container */
+.cmt-replies {
+  margin-left: 20px;
+}
+
+/* Comments list */
+.cmt-comments {
+  margin-top: 10px;
+}

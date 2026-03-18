@@ -1,0 +1,20 @@
+.pb-wrapper {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 16px;
+}
+
+.pb-outer {
+  border: 1px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.pb-inner {
+  background-color: green;
+  width: 50%;
+  color: white;
+  text-align: right;
+  /* since we have added transLateX in styles, the filled bar moved to the left so need to push content to right end */
+  transition: 0.5s ease-in;
+}

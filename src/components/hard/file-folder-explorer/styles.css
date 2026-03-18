@@ -1,0 +1,79 @@
+.ff-indent {
+  padding-left: 20px;
+}
+
+.ff-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 2px 0;
+}
+
+.ff-icon {
+  cursor: pointer;
+}
+
+.ff-icon:hover {
+  color: #007bff;
+}
+
+/* Modal */
+.ff-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.ff-modal {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 300px;
+}
+
+.ff-modal-input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 8px;
+}
+
+.ff-modal-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.ff-modal-btn {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ff-add-btn {
+  background: #28a745;
+  color: white;
+}
+
+.ff-add-btn:hover {
+  background: #1e7e34;
+}
+
+.ff-cancel-btn {
+  background: #6c757d;
+  color: white;
+}
+
+.ff-cancel-btn:hover {
+  background: #545b62;
+}

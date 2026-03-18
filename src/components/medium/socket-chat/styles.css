@@ -1,0 +1,347 @@
+/* Socket Chat UI Styles */
+.sc-container {
+  width: 100%;
+  max-width: 500px;
+  height: 600px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+/* Username Setup */
+.sc-username-setup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 40px;
+  text-align: center;
+}
+
+.sc-username-setup h3 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.sc-username-setup p {
+  color: #7f8c8d;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.sc-username-setup input {
+  width: 300px;
+  padding: 15px 20px;
+  border: 2px solid #e1e8ed;
+  border-radius: 25px;
+  font-size: 16px;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.sc-username-setup input:focus {
+  border-color: #3498db;
+}
+
+.sc-username-setup small {
+  color: #95a5a6;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+/* Chat Header */
+.sc-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sc-header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.sc-header small {
+  display: block;
+  opacity: 0.8;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.sc-connection-info {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sc-status {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sc-status.sc-connected {
+  color: #2ecc71;
+}
+
+.sc-status.sc-disconnected {
+  color: #e74c3c;
+}
+
+.sc-user-count {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* Error Banner */
+.sc-error-banner {
+  background: #e74c3c;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.sc-error-banner button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sc-error-banner button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Messages Container */
+.sc-messages-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+.sc-messages-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sc-messages-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.sc-messages-container::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.sc-messages-container::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Messages */
+.sc-message {
+  margin-bottom: 20px;
+  animation: sc-fadeIn 0.3s ease;
+}
+
+.sc-message.sc-own-message {
+  text-align: right;
+}
+
+.sc-message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.sc-own-message .sc-message-header {
+  flex-direction: row-reverse;
+}
+
+.sc-username {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.sc-time {
+  font-size: 12px;
+  color: #7f8c8d;
+}
+
+.sc-message-content {
+  display: inline-block;
+  background: white;
+  padding: 12px 16px;
+  border-radius: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 80%;
+  word-wrap: break-word;
+  line-height: 1.4;
+}
+
+.sc-own-message .sc-message-content {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  margin-left: auto;
+}
+
+/* System Messages */
+.sc-system-message {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.sc-system-message .sc-message-content {
+  background: #ecf0f1;
+  color: #7f8c8d;
+  font-style: italic;
+  font-size: 14px;
+  border-radius: 15px;
+  padding: 8px 15px;
+  display: inline-block;
+}
+
+/* Typing Indicator */
+.sc-typing-indicator {
+  margin: 10px 0;
+  animation: sc-fadeIn 0.3s ease;
+}
+
+.sc-typing-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #7f8c8d;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.sc-typing-dots {
+  display: flex;
+  gap: 3px;
+}
+
+.sc-typing-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #bdc3c7;
+  animation: sc-typingDots 1.4s infinite;
+}
+
+.sc-typing-dots span:nth-child(1) {
+  animation-delay: 0ms;
+}
+
+.sc-typing-dots span:nth-child(2) {
+  animation-delay: 200ms;
+}
+
+.sc-typing-dots span:nth-child(3) {
+  animation-delay: 400ms;
+}
+
+@keyframes sc-typingDots {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-10px);
+    opacity: 1;
+  }
+}
+
+/* Input Section */
+.sc-input-section {
+  display: flex;
+  padding: 20px;
+  background: white;
+  border-top: 1px solid #e1e8ed;
+  gap: 12px;
+}
+
+.sc-input-section input {
+  flex: 1;
+  padding: 12px 20px;
+  border: 2px solid #e1e8ed;
+  border-radius: 25px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.sc-input-section input:focus {
+  border-color: #3498db;
+}
+
+.sc-input-section input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.sc-input-section button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sc-input-section button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.sc-input-section button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@keyframes sc-fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

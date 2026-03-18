@@ -1,0 +1,111 @@
+/* Main container */
+.paginated-container {
+  width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  margin: 0;
+}
+
+/* Filter checkbox */
+.header label {
+  font-size: 14px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.header input[type="checkbox"] {
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+/* Article cards */
+.article-card {
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+}
+
+.article-card h3 {
+  display: flex;
+  align-items: center;
+  margin-top: 0;
+}
+
+/* Bookmark icon */
+.bookmark {
+  font-size: 20px;
+  color: #ccc;
+  transition: all 0.2s ease;
+}
+
+.bookmark.active {
+  color: gold;
+}
+
+.bookmark:hover {
+  transform: scale(1.2);
+}
+
+/* Article content */
+.article-card p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Empty message */
+#no-articles-message,
+[data-testid="no-articles-message"] {
+  text-align: center;
+  color: #888;
+  padding: 20px 0;
+}
+
+/* Pagination Buttons */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+  background: #fafafa;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #eaeaea;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 14px;
+  color: #333;
+}

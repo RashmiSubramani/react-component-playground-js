@@ -1,0 +1,22 @@
+.sld-container {
+  width: 300px;
+  margin: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.sld-label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.sld-input {
+  width: 100%;
+  cursor: pointer;
+}
+
+.sld-range {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #555;
+}

@@ -1,0 +1,34 @@
+.wa-app {
+  padding: 20px;
+}
+
+.wa-search {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wa-input {
+  padding: 8px;
+}
+
+.wa-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.wa-card {
+  background: #f3f3f3;
+  padding: 16px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.wa-error {
+  color: red;
+}

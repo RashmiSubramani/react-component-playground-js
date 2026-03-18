@@ -1,0 +1,42 @@
+.pagination-fe-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.pagination-fe-controls {
+  padding: 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.pagination-fe-nav {
+  cursor: pointer;
+  padding: 8px 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pagination-fe-nav:hover {
+  text-decoration: underline;
+}
+
+.pagination-fe-page {
+  font-size: 1.1rem;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.pagination-fe-page:hover {
+  text-decoration: underline;
+}
+
+.pagination-fe-page-active {
+  font-weight: bold;
+  text-decoration: underline;
+}

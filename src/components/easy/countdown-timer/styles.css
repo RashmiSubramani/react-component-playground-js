@@ -1,0 +1,11 @@
+.ct-timer {
+  background-color: darkslategray;
+  border-radius: 10px;
+  color: white;
+  padding: 20px;
+  font-size: 24px;
+}
+
+.ct-colon {
+  font-size: 30px;
+}

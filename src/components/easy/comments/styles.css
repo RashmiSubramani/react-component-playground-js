@@ -1,0 +1,33 @@
+.comments-container {
+  max-width: 800px;
+  margin: 40px auto;
+  border-radius: 6px;
+  border: 1px solid black;
+  padding: 16px;
+}
+
+.comments-item {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin: 16px 0;
+  border-left: 2px solid #ddd;
+  padding-left: 8px;
+}
+
+.comments-avatar {
+  width: 40px;
+  padding: 4px;
+  border-radius: 50%;
+}
+
+.comments-username {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.comments-text {
+  padding: 0 8px;
+  font-size: 0.9rem;
+  color: #444;
+}

@@ -1,0 +1,75 @@
+.ist-container {
+  position: relative;
+  width: 800px;
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.ist-slide {
+  transform: translateX(0);
+}
+
+.ist-image {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+.ist-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 8px;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.ist-arrow:hover {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.ist-arrow-left {
+  left: 8px;
+}
+
+.ist-arrow-right {
+  right: 8px;
+}
+
+/* Next slide animation */
+@keyframes ist-slide-next {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Previous slide animation */
+@keyframes ist-slide-prev {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.ist-animate-slide-next {
+  animation: ist-slide-next 0.7s ease forwards;
+}
+
+.ist-animate-slide-prev {
+  animation: ist-slide-prev 0.7s ease forwards;
+}

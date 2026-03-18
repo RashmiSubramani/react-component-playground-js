@@ -1,0 +1,37 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  font-size: 40px;
+  gap: 5px;
+}
+
+.star {
+  cursor: pointer;
+  color: lightgray;
+  position: relative;
+  display: inline-block;
+}
+
+.star.full {
+  color: gold;
+}
+
+.star.half {
+  color: lightgray;
+}
+
+.star.half::before {
+  content: "★";
+  color: gold;
+  position: absolute;
+  width: 50%;
+  overflow: hidden;
+  display: block;
+  top: 0;
+  left: 0;
+}
+
+/* p {
+  margin-left: 10px;
+  font-size: 18px;
+} */

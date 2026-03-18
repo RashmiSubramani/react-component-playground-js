@@ -1,0 +1,68 @@
+.stp-stepper {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.stp-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stp-step-number {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5px;
+  z-index: 2;
+}
+
+.stp-step-name {
+  font-size: 14px;
+}
+
+.stp-active .stp-step-number {
+  background-color: #157ae5 !important;
+  color: #fff;
+}
+
+.stp-complete .stp-step-number {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.stp-progress-bar {
+  position: absolute;
+  top: 25%;
+  left: 0;
+  height: 4px;
+  background-color: #ccc;
+}
+
+.stp-progress {
+  height: 100%;
+  background-color: #28a745;
+  transition: 0.2s ease;
+}
+
+.stp-btn {
+  padding: 8px 20px;
+  background-color: #157ae5;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.stp-btn:hover {
+  background-color: #1062b8;
+}

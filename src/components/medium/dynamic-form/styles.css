@@ -1,0 +1,126 @@
+/* Dynamic Form Styles */
+
+/* Form container */
+.df-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px 30px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+/* Form title */
+.df-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+  color: #333;
+}
+
+/* Form group */
+.df-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label */
+.df-label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Input, textarea, select */
+.df-input {
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.df-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* Error state */
+.df-input.df-error-input {
+  border-color: #dc3545;
+  background-color: #fff5f5;
+}
+
+.df-error {
+  color: #dc3545;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* Button */
+.df-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.df-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Radio group */
+.df-radio-group {
+  display: flex;
+  gap: 15px;
+}
+
+.df-radio-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Checkbox group / multi-select */
+.df-checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.df-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Accessibility focus outline for checkboxes and radios */
+.df-container input[type="checkbox"]:focus,
+.df-container input[type="radio"]:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .df-container {
+    padding: 15px 20px;
+  }
+
+  .df-radio-group,
+  .df-checkbox-group {
+    flex-direction: column;
+  }
+}

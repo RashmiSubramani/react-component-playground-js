@@ -1,0 +1,104 @@
+import React, { useState, useEffect } from "react";
+import "./styles.css";
+
+const initialBoard = Array(9).fill(null);
+
+const winCombos = [
+  [0, 1, 2],
+  [3, 4, 5],
+  [6, 7, 8],
+  [0, 3, 6],
+  [1, 4, 7],
+  [2, 5, 8],
+  [0, 4, 8],
+  [2, 4, 6],
+];
+
+function TicTacToe() {
+  const [board, setBoard] = useState(initialBoard);
+  const [isHumanTurn, setIsHumanTurn] = useState(true);
+  const [winner, setWinner] = useState(null);
+
+  const checkWinner = (board) => {
+    for (let combo of winCombos) {
+      const [a, b, c] = combo;
+      if (board[a] && board[a] === board[b] && board[a] === board[c]) {
+        return board[a];
+      }
+    }
+
+    return board.every((cell) => cell) ? "Tie" : null;
+  };
+
+  const handleClick = (index) => {
+    if (!board[index] && isHumanTurn && !winner) {
+      const newBoard = [...board];
+      newBoard[index] = "X";
+      setBoard(newBoard);
+      setIsHumanTurn(false);
+    }
+  };
+
+  useEffect(() => {
+    if (winner || isHumanTurn) return;
+
+    const emptyIndices = board
+      .map((cell, idx) => (cell === null ? idx : null))
+      .filter((idx) => idx !== null);
+
+    if (emptyIndices.length === 0) return;
+
+    const randomMove =
+      emptyIndices[Math.floor(Math.random() * emptyIndices.length)];
+
+    const newBoard = [...board];
+    newBoard[randomMove] = "O";
+
+    const timer = setTimeout(() => {
+      setBoard(newBoard);
+      setIsHumanTurn(true);
+    }, 1000);
+
+    return () => clearTimeout(timer);
+  }, [isHumanTurn, board, winner]);
+
+  useEffect(() => {
+    const result = checkWinner(board);
+    if (result) setWinner(result);
+  }, [board]);
+
+  const resetGame = () => {
+    setBoard(initialBoard);
+    setIsHumanTurn(true);
+    setWinner(null);
+  };
+
+  return (
+    <div className="tic-tac-toe-app">
+      <h1>Tic Tac Toe</h1>
+
+      <div className={`boardTicTacToe ${winner ? "disabled" : ""}`}>
+        {board.map((cell, idx) => (
+          <div
+            key={idx}
+            className="cellTicTacToe"
+            onClick={() => handleClick(idx)}
+          >
+            {cell}
+          </div>
+        ))}
+      </div>
+
+      {winner && (
+        <div className="messageTicTacToe">
+          {winner === "Tie" ? "It's a Tie!" : `${winner} wins!`}
+          <button className="resetTicTacToe" onClick={resetGame}>
+            Restart
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default TicTacToe;

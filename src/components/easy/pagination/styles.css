@@ -1,0 +1,72 @@
+.pagination-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.pagination-controls {
+  padding: 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.pagination-nav {
+  cursor: pointer;
+  padding: 8px 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pagination-nav:hover {
+  text-decoration: underline;
+}
+
+.pagination-page {
+  font-size: 1.1rem;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.pagination-page:hover {
+  text-decoration: underline;
+}
+
+.pagination-page-active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* ─── PRODUCT CARD ──────────────────────────────────── */
+.product-card {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.product-card-img {
+  height: 140px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.product-card-title {
+  font-weight: bold;
+  padding: 6px 0;
+  font-size: 0.85rem;
+}
+
+.product-card-price {
+  padding: 4px 0;
+  font-size: 1rem;
+}
+
+.product-card-discount {
+  padding: 4px 0;
+  font-size: 0.8rem;
+  color: #666;
+}

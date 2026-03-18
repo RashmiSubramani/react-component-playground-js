@@ -1,0 +1,59 @@
+.dms-wrapper {
+  padding: 50px;
+}
+
+.dms-dropdown {
+  width: 200px;
+  position: relative;
+  font-family: sans-serif;
+}
+
+.dms-header {
+  padding: 10px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dms-menu {
+  position: absolute;
+  width: 100%;
+  border: 1px solid #ccc;
+  background: white;
+  margin-top: 4px;
+  max-height: 150px;
+  overflow-y: auto;
+  list-style: none;
+  padding: 0;
+  z-index: 10;
+}
+
+.dms-item {
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.dms-item:hover,
+.dms-item.dms-active {
+  background-color: #f0f0f0;
+}
+
+.dms-item.dms-selected {
+  background-color: #e8f4fd;
+}
+
+.dms-arrow {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.dms-checkbox {
+  width: 10px;
+}

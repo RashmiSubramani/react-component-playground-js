@@ -1,0 +1,17 @@
+.bc-breadcrumb {
+  font-size: 14px;
+}
+
+.bc-breadcrumb a {
+  color: blue;
+  text-decoration: none;
+}
+
+.bc-separator {
+  margin: 0 6px;
+}
+
+.bc-current {
+  color: gray;
+  font-weight: bold;
+}

@@ -1,0 +1,43 @@
+.page-container {
+  text-align: center;
+  padding: 50px;
+  height: 100vh;
+}
+
+/* Open button */
+.btn-open {
+  padding: 10px;
+  cursor: pointer;
+  background-color: lightgray;
+  border-radius: 10px;
+  border: none;
+}
+
+/* Backdrop */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Modal Box */
+.modal-box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Close button */
+.btn-close {
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  background-color: lightgray;
+  border-radius: 10px;
+  border: none;
+}

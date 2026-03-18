@@ -1,0 +1,10 @@
+.actionButton {
+  margin-right: 8px;
+  margin-top: 8px;
+  background-color: lightgrey;
+  border: 1px solid black;
+  padding: 4px;
+  border-radius: 5px;
+  width: 150px;
+  height: 40px;
+}

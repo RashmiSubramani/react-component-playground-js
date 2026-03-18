@@ -1,0 +1,95 @@
+/* Pagination Controls */
+.pg-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  padding: 12px 0;
+}
+
+/* Prev / Next Buttons */
+.pg-nav {
+  cursor: pointer;
+  padding: 6px 12px;
+  margin: 0 8px;
+  border: 1px solid #666;
+  border-radius: 4px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+.pg-nav:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.pg-nav:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+/* Page Numbers */
+.pg-number {
+  cursor: pointer;
+  padding: 6px 10px;
+  margin: 0 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  background: #fafafa;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.pg-number:hover {
+  background: #eaeaea;
+}
+
+/* Active Page */
+.pg-number-active {
+  background: #333;
+  color: white;
+  border-color: #333;
+  font-weight: bold;
+}
+
+/* Wrapper for product list */
+.pg-card-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+  padding: 8px 0;
+}
+
+/* Product Card */
+.pg-card {
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  border-radius: 8px;
+  width: 180px;
+  padding: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pg-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.pg-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+}
+
+/* Title Styling */
+.pg-card-title {
+  font-weight: 600;
+  margin-top: 6px;
+  font-size: 14px;
+  color: #333;
+}

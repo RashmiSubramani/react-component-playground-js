@@ -1,0 +1,93 @@
+.cal-wrapper {
+  width: 320px;
+}
+
+.cal-calendar {
+  width: 320px;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 8px;
+  font-family: sans-serif;
+}
+
+.cal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cal-navBtn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+}
+
+.cal-navBtn:hover {
+  background: #f0f0f0;
+}
+
+.cal-weekdays,
+.cal-days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-top: 10px;
+  text-align: center;
+}
+
+.cal-weekdays div {
+  font-weight: bold;
+  color: #555;
+}
+
+.cal-day {
+  padding: 10px;
+  margin: 2px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cal-day:hover {
+  background: #f0f0f0;
+}
+
+.cal-empty {
+  visibility: hidden;
+}
+
+.cal-today {
+  border: 2px solid #007bff;
+}
+
+.cal-selected {
+  background: green;
+  color: white;
+}
+
+.cal-selected:hover {
+  background: #51e47b;
+}
+
+.cal-today-btn {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.cal-today-btn:hover {
+  background: #0056b3;
+}
+
+.cal-selected-date {
+  margin-top: 10px;
+  font-size: 14px;
+}

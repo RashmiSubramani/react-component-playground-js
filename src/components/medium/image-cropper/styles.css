@@ -1,0 +1,75 @@
+/* Image Cropper Styles */
+
+.ic-wrapper {
+  padding: 20px;
+}
+
+.ic-canvas {
+  border: 1px solid #ccc;
+  cursor: crosshair;
+  display: block;
+  margin-top: 12px;
+}
+
+.ic-hidden-img {
+  display: none;
+}
+
+.ic-crop-btn {
+  margin-top: 10px;
+  padding: 8px 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.ic-crop-btn:hover {
+  background: #0056b3;
+}
+
+.ic-result {
+  margin-top: 20px;
+}
+
+.ic-result img {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* Commented-out carousel version styles */
+.ic-carousel {
+  display: flex;
+  gap: 12px;
+}
+
+.ic-carousel-image {
+  width: 200px;
+  height: 140px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.ic-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ic-modal {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.ic-crop-container {
+  position: relative;
+  width: 400px;
+  height: 300px;
+}
